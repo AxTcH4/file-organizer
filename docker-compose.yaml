@@ -1,0 +1,10 @@
+services:
+  file-organizer-db:
+    image: qdrant/qdrant:latest
+    ports: 
+      - "6633:6333"
+      - "6634:6334"
+    restart: always
+    volumes: 
+    - ./qdrant-storage:/qdrant/storage
+
